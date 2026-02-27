@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cloudflare R2 Configuration -->
+    <!-- 
+    ⚠️ IMPORTANT: This file contains sensitive credentials!
+    ⚠️ DO NOT commit this file to Git! It's already in .gitignore
+    
+    API Token Name: R2 User Token
+    Account ID: 6fb4702f64c057c1c74ff6c078829e8d
+    Bucket Name: safecloud-files
+    -->
+    
+    <!-- Access Key ID -->
+    <string name="r2_access_key_id">1e2e824260e8e119912cc42c6a9cf047</string>
+    
+    <!-- Secret Access Key -->
+    <string name="r2_secret_access_key">e857b628d72951f64b85b11bf5bd2a3bd6bca67d9ce88e226e50d4d60ad41269</string>
+    
+    <!-- Endpoint URL -->
+    <string name="r2_endpoint_url">https://6fb4702f64c057c1c74ff6c078829e8d.r2.cloudflarestorage.com</string>
+    
+    <!-- Bucket Name -->
+    <string name="r2_bucket_name">safecloud-files</string>
+</resources>

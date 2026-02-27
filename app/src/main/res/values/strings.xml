@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">SafeCloud</string>
+    <string name="splash_tagline">Secure cloud storage. Encrypted on device.</string>
+    <string name="login">Log In</string>
+    <string name="register">Sign Up</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="logout">Logout</string>
+    <string name="upload">Upload</string>
+    <string name="my_files">My Files</string>
+    <string name="storage_used">Storage used</string>
+    <string name="storage">Storage</string>
+    <string name="free">FREE</string>
+    <string name="used">Used</string>
+    <string name="total">Total</string>
+    <string name="recent_files">Recent Files</string>
+    <string name="no_files">No files yet. Tap Upload to add one.</string>
+    <string name="uploading">Uploading…</string>
+    <string name="download">Download</string>
+    <string name="delete">Delete</string>
+    <string name="file_details">File details</string>
+    <string name="select_file">Select file</string>
+    <string name="search_folders_files">Search folders, files…</string>
+    <string name="shared_with_me">Shared with me…</string>
+    <string name="last_modified">Last Modified</string>
+    <string name="music">Music</string>
+    <string name="documents">Documents</string>
+    <string name="pictures">Pictures</string>
+    <string name="files">Files</string>
+    <string name="see_details">See Details &gt;</string>
+
+    <!-- New Strings -->
+    <string name="create_account">Create Account</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="all_fields_are_required">All fields are required</string>
+    <string name="invalid_email_format">Invalid email format</string>
+    <string name="password_must_be_at_least_6_characters">Password must be at least 6 characters</string>
+    <string name="dont_have_account">Don\'t have an account? Sign up</string>
+    <string name="dont_have_account_prefix">Don\'t have an account?</string>
+    <string name="already_have_account_prefix">Already have an account?</string>
+    <string name="email_and_password_are_required">Email and password are required</string>
+    <string name="or">Or</string>
+    <string name="gb_free">%d GB\nFREE</string>
+    <string name="gb_used">%d GB\nUSED</string>
+    <string name="total_gb">Total\n%d GB</string>
+    <string name="used_gb">Used\n%d GB</string>
+    <string name="videos">Videos</string>
+
+    <!-- Trash -->
+    <string name="trash">Trash</string>
+    <string name="trash_empty">Trash is empty</string>
+    <string name="deleted_files_appear_here">Deleted files will appear here</string>
+    <string name="restore">Restore</string>
+    <string name="empty_trash">Empty Trash</string>
+
+    <!-- Navigation &amp; Settings -->
+    <string name="nav_home">Home</string>
+    <string name="nav_trash">Trash</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_help_support">Help &amp; Support</string>
+    <string name="safecloud_user">SafeCloud User</string>
+    <string name="settings">Settings</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="auto_delete_trash">Auto-delete Trash</string>
+    <string name="after_30_days">After 30 days</string>
+    <string name="biometric_lock">Biometric Lock</string>
+    <string name="use_fingerprint_to_unlock">Use fingerprint to unlock</string>
+    <string name="about">About</string>
+    <string name="app_version">App Version</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="danger_zone">Danger Zone</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="account">Account</string>
+
+</resources>
